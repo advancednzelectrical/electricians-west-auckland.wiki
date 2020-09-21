@@ -10,15 +10,15 @@ DIY or faulty electrical work can lead to fires, extensive damage to your proper
 
 A registered electrician West Auckland has to complete numerous assessments and exams. Thereafter, he or she becomes an electrician. This means they understand all the New Zealand rules and regulations. It will ensure that the electrical work at your home is done with safety. 
 
-**Avoid Problems When Making an Insurance Claim **
+<b>Avoid Problems When Making an Insurance Claim </b>
 
 A registered electrician west Auckland will be providing you with a certificate of compliance and/or an electrical safety certificate for the electric services. This assures that electrical work is performed by keeping in mind the safety requirements. Keeping these documents in a safe place can be beneficial in case you make an insurance claim or sell your home.
 
-**Quality workmanship guaranteed **
+<b>Quality workmanship guaranteed</b>
 
 A registered electrician west Auckland will be able to assure you complete satisfaction. All Advanced Electrical services electrician undergo strict training to ensure quality workmanship. 
 
-Electrical Tools & Equipment
+<b>Electrical Tools & Equipment</b>
 
 By hiring a registered electrician West Auckland, you’ll be confident that they” ll have the right tools that are required for the job. Registered electricians use top-notch tools to make the cleaning task quick. 
 
